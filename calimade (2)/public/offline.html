@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080808" />
+    <title>CaliMade Offline mode</title>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;800&family=Bebas+Neue&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --bg: #080808;
+        --card: #141414;
+        --border: #222222;
+        --gray-light: #888888;
+        --blue-light: #5A8DE8;
+      }
+      body {
+        background-color: var(--bg);
+        color: #ffffff;
+        font-family: 'Barlow', sans-serif;
+      }
+    </style>
+  </head>
+  <body class="min-h-screen flex flex-col items-center justify-center p-6 text-center">
+    <div class="max-w-md w-full bg-[var(--card)] border border-[var(--border)] rounded-3xl p-8 shadow-2xl flex flex-col items-center">
+      <!-- Icon graphic -->
+      <div class="w-16 h-16 rounded-2xl bg-zinc-900 border border-[var(--border)] flex items-center justify-center text-amber-500 mb-6">
+        <svg class="w-8 h-8 text-amber-400 stroke-[1.5]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M8.284 16.284A3 3 0 0 0 12 21a3 3 0 0 0 3.716-4.716m-7.432 0a3 3 0 1 0-1.432-4.715m7.432 4.715A3 3 0 1 0 16.5 11.284m-4.5 4.5A3 3 0 1 1 12 3a3 3 0 0 1 0 12Z" />
+        </svg>
+      </div>
+
+      <h1 class="text-3xl font-extrabold tracking-tight uppercase font-sans text-amber-400 mb-2 font-mono">You are Offline</h1>
+      <p class="text-xs font-mono uppercase tracking-widest text-[var(--gray-light)] mb-4">Connection Lost</p>
+
+      <p class="text-[13px] text-[var(--gray-light)] leading-relaxed mb-6">
+        Your daily workout schedule, exercises, and journal notes are stored securely on this device! CaliMade will sync with the cloud as soon as your connection is restored.
+      </p>
+
+      <!-- Offline friendly action -->
+      <button onclick="window.location.reload()" class="w-full bg-zinc-800 border border-[var(--border)] hover:bg-zinc-700 text-white font-bold text-xs uppercase tracking-wider py-3.5 px-4 rounded-xl cursor-pointer transition-all active:scale-98">
+        Retry Connection
+      </button>
+
+      <div class="mt-6 flex items-center gap-2 text-[10px] text-[var(--gray-light)] font-mono uppercase">
+        <span class="w-2 h-2 rounded-full bg-amber-500 animate-ping"></span>
+        <span>Offline Cache Mode Active</span>
+      </div>
+    </div>
+  </body>
+</html>
